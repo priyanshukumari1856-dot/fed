@@ -1,0 +1,35 @@
+*{ margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;}
+
+body{
+    background-color: blue;
+}
+header{
+    background-color: aqua;
+    color: blanchedalmond;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+}
+header h2{
+color: aquamarine;
+}
+nav{
+    display: flex;
+    gap: 20PX;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+button{
+    background-color: bisque;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    
+}
